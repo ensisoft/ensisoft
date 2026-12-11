@@ -1,25 +1,16 @@
-## Your Digital Problems Solved !
+![Screenshot](itch-cover.png "DETONATOR2D 2.5D GAME ENGINE")
 
-Hello there!  👋
+# [DETONATOR 2D](https://github.com/ensisoft/detonator) 2D/2.5D GAME ENGINE & EDITOR
+<br>
 
-I'm a freelance software developer available for hire, doubling as an indie game / game engine developer in my free time.
+![Screenshot](summit-smash-menu.png "DETONATOR2D 2.5D GAME ENGINE")
+![Screenshot](summit-smash-night.jpg "DETONATOR2D 2.5D GAME ENGINE")
 
-* Over 20 years of professional experience
-* Ex NVIDIA (4.5 years, +3 years working with VR and UE4)
-* Experience in computer graphics, OpenGL and OpenGL ES2/3
-* Experience in multimedia such as GStreamer
-* Experience with system and driver development (have implemented a OpenGL ES, OpenCL, OpenMAX drivers)
-* Experience with embedded and desktop development, Linux, Windows, Android and QNX
-* Strong skills in C, C++ and native development
-* Experience in startups (TechStars 2020 alumni)
-  
-📫 How to reach me<br>
-Go to https://ensisoft.com/ and send a message
+# [SUMMIT SMASH](https://ensisoft.itch.io/summit-smash) 5 Proud nations, 3 cannons, one mountain, who will stand tall?
+# [GAMES123.NET](https://games123.net) More games
 
-🔭 You might want to check out<br>
-[DETONATOR 2D](https://github.com/ensisoft/detonator) game engine
-
-
+## [RESUME](https://games123.net/resume.html)
+## [CONTACT](https://games123.net/contact.php)
 
 <!--
 **ensisoft/ensisoft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
